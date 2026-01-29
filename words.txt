@@ -1,0 +1,100 @@
+apple, a red or green fruit
+banana, a yellow fruit
+cherry, a small red fruit
+date, a sweet brown fruit
+orange, a citrus fruit
+grape, a small round fruit
+strawberry, a red fruit with seeds
+raspberry, a soft red fruit
+kiwi, a small brown fruit
+mango, a tropical fruit
+pear, a green fruit
+peach, a soft orange fruit
+plum, a purple fruit
+apricot, a small orange fruit
+pineapple, a tropical fruit
+lemon, a sour yellow fruit
+lime, a green citrus fruit
+watermelon, a large green fruit
+cantaloupe, a type of melon
+honeydew, a sweet green melon
+papaya, a tropical orange fruit
+guava, a tropical green fruit
+fig, a soft purple fruit
+pomegranate, a fruit with many seeds
+blackberry, a dark berry fruit
+blueberry, a small blue fruit
+cranberry, a sour red fruit
+grapefruit, a large citrus fruit
+tangerine, a small orange fruit
+nectarine, a smooth peach-like fruit
+coconut, a hard-shelled fruit
+avocado, a green creamy fruit
+passionfruit, a tropical seeded fruit
+lychee, a small white fruit
+dragonfruit, a tropical spotted fruit
+jackfruit, a very large fruit
+starfruit, a star-shaped fruit
+mulberry, a dark berry fruit
+olive, a small green fruit
+currant, a tiny berry fruit
+gooseberry, a green berry fruit
+kumquat, a small citrus fruit
+mandarin, a sweet orange fruit
+plantain, a starchy banana-like fruit
+quince, a hard yellow fruit
+red, a strong primary colour
+blue, the colour of the sky
+green, the colour of grass
+yellow, a bright colour
+orange, a warm colour
+purple, a royal colour
+pink, a light red colour
+brown, the colour of wood
+black, the darkest colour
+white, the lightest colour
+grey, a neutral colour
+cyan, a blue-green colour
+magenta, a bright pink colour
+teal, a green-blue colour
+navy, a dark blue colour
+maroon, a dark red colour
+violet, a purple shade
+indigo, a deep blue colour
+turquoise, a bright blue colour
+gold, a shiny yellow colour
+silver, a metallic grey colour
+bronze, a brown metallic colour
+beige, a pale brown colour
+cream, an off-white colour
+ivory, a soft white colour
+lime, a bright green colour
+olive, a dull green colour
+mint, a light green colour
+peach, a soft orange colour
+coral, a pink-orange colour
+lavender, a light purple colour
+plum, a dark purple colour
+charcoal, a dark grey colour
+tan, a light brown colour
+khaki, a dusty brown colour
+salmon, a pink-orange shade
+amber, a golden colour
+aqua, a light blue colour
+crimson, a deep red colour
+mustard, a yellow-brown colour
+rose, a soft pink colour
+chocolate, a deep brown colour
+coffee, a dark brown colour
+sand, a pale yellow colour
+snow, a bright white colour
+midnight, a very dark blue colour
+forest, a deep green colour
+slate, a blue-grey colour
+steel, a metallic grey colour
+smoke, a pale grey colour
+pearl, a shiny white colour
+ruby, a deep red colour
+emerald, a rich green colour
+sapphire, a deep blue colour
+topaz, a golden colour
